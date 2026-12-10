@@ -1,0 +1,110 @@
+[
+ [
+  11,
+  "Q-learning \u03b5=0.2",
+  1011,
+  {
+   "wins": 4204,
+   "losses": 4894,
+   "draws": 902,
+   "cutoffs": 0,
+   "mean": -0.069
+  }
+ ],
+ [
+  11,
+  "baseline hit<20",
+  1011,
+  {
+   "wins": 2962,
+   "losses": 6462,
+   "draws": 576,
+   "cutoffs": 0,
+   "mean": -0.35
+  }
+ ],
+ [
+  22,
+  "Q-learning \u03b5=0.2",
+  1022,
+  {
+   "wins": 4209,
+   "losses": 4847,
+   "draws": 944,
+   "cutoffs": 0,
+   "mean": -0.0638
+  }
+ ],
+ [
+  22,
+  "baseline hit<20",
+  1022,
+  {
+   "wins": 2935,
+   "losses": 6481,
+   "draws": 584,
+   "cutoffs": 0,
+   "mean": -0.3546
+  }
+ ],
+ [
+  33,
+  "Q-learning \u03b5=0.2",
+  1033,
+  {
+   "wins": 4178,
+   "losses": 4941,
+   "draws": 881,
+   "cutoffs": 0,
+   "mean": -0.0763
+  }
+ ],
+ [
+  33,
+  "baseline hit<20",
+  1033,
+  {
+   "wins": 2950,
+   "losses": 6496,
+   "draws": 554,
+   "cutoffs": 0,
+   "mean": -0.3546
+  }
+ ],
+ [
+  11,
+  "Q-learning \u03b5=0.0",
+  1011,
+  {
+   "wins": 4102,
+   "losses": 4900,
+   "draws": 998,
+   "cutoffs": 0,
+   "mean": -0.0798
+  }
+ ],
+ [
+  22,
+  "Q-learning \u03b5=0.0",
+  1022,
+  {
+   "wins": 4161,
+   "losses": 4909,
+   "draws": 930,
+   "cutoffs": 0,
+   "mean": -0.0748
+  }
+ ],
+ [
+  33,
+  "Q-learning \u03b5=0.0",
+  1033,
+  {
+   "wins": 4227,
+   "losses": 4877,
+   "draws": 896,
+   "cutoffs": 0,
+   "mean": -0.065
+  }
+ ]
+]
